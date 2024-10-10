@@ -8,3 +8,4 @@
 - `2024-10-10 15:26:07 +0530` — update bootcamp model notes
 - `2024-10-10 16:49:19 +0530` — adjust scope 1-3 emission factors
 - `2024-10-10 17:54:53 +0530` — update bootcamp model notes
+- `2024-10-10 18:13:24 +0530` — tighten validation checks
