@@ -13,3 +13,4 @@
 - `2024-10-15 12:26:33 +0530` — misc updates
 - `2024-10-15 12:34:43 +0530` — adjust scope 1-3 emission factors
 - `2024-10-15 13:49:38 +0530` — clean up formatting
+- `2024-10-15 14:51:27 +0530` — add benchmark notes
