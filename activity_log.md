@@ -17,3 +17,4 @@
 - `2024-10-15 15:44:10 +0530` — update todo checklist
 - `2024-10-20 16:08:30 +0530` — update notes
 - `2024-10-20 17:30:46 +0530` — refine modal shift route clusters
+- `2024-10-20 18:19:14 +0530` — update bootcamp model notes
