@@ -22,3 +22,4 @@
 - `2024-10-23 21:39:02 +0530` — simplify config handling
 - `2024-10-25 18:29:55 +0530` — clean up formatting
 - `2024-10-25 18:38:09 +0530` — update bootcamp model notes
+- `2024-10-25 20:37:38 +0530` — adjust scope 1-3 emission factors
