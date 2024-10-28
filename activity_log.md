@@ -24,3 +24,4 @@
 - `2024-10-25 18:38:09 +0530` — update bootcamp model notes
 - `2024-10-25 20:37:38 +0530` — adjust scope 1-3 emission factors
 - `2024-10-28 18:56:57 +0530` — update bootcamp model notes
+- `2024-10-28 20:11:59 +0530` — add benchmark notes
