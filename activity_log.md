@@ -29,3 +29,4 @@
 - `2024-11-03 17:36:48 +0530` — adjust scope 1-3 emission factors
 - `2024-11-04 10:31:00 +0530` — refine modal shift route clusters
 - `2024-11-04 11:47:44 +0530` — tighten validation checks
+- `2024-11-04 12:36:38 +0530` — reorganize module structure
