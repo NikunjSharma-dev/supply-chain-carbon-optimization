@@ -32,3 +32,4 @@
 - `2024-11-04 12:36:38 +0530` — reorganize module structure
 - `2024-11-04 14:02:09 +0530` — update todo checklist
 - `2024-11-04 14:47:18 +0530` — misc updates
+- `2024-11-04 15:31:01 +0530` — update bootcamp model notes
