@@ -36,3 +36,4 @@
 - `2024-11-04 16:53:54 +0530` — tighten validation checks
 - `2024-11-04 17:45:15 +0530` — update notes
 - `2024-11-04 18:46:15 +0530` — refactor helper logic
+- `2024-11-04 20:09:51 +0530` — adjust scope 1-3 emission factors
