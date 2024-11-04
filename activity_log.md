@@ -35,3 +35,4 @@
 - `2024-11-04 15:31:01 +0530` — update bootcamp model notes
 - `2024-11-04 16:53:54 +0530` — tighten validation checks
 - `2024-11-04 17:45:15 +0530` — update notes
+- `2024-11-04 18:46:15 +0530` — refactor helper logic
