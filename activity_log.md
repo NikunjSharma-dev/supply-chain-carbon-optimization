@@ -27,3 +27,4 @@
 - `2024-10-28 20:11:59 +0530` — add benchmark notes
 - `2024-10-28 21:16:09 +0530` — update todo checklist
 - `2024-11-03 17:36:48 +0530` — adjust scope 1-3 emission factors
+- `2024-11-04 10:31:00 +0530` — refine modal shift route clusters
