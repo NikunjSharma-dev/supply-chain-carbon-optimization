@@ -33,3 +33,4 @@
 - `2024-11-04 14:02:09 +0530` — update todo checklist
 - `2024-11-04 14:47:18 +0530` — misc updates
 - `2024-11-04 15:31:01 +0530` — update bootcamp model notes
+- `2024-11-04 16:53:54 +0530` — tighten validation checks
