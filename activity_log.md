@@ -39,3 +39,4 @@
 - `2024-11-04 20:09:51 +0530` — adjust scope 1-3 emission factors
 - `2024-11-04 21:39:15 +0530` — refine modal shift route clusters
 - `2024-11-05 17:16:47 +0530` — adjust scope 1-3 emission factors
+- `2024-11-17 17:44:33 +0530` — simplify config handling
