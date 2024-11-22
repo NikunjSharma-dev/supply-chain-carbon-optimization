@@ -41,3 +41,4 @@
 - `2024-11-05 17:16:47 +0530` — adjust scope 1-3 emission factors
 - `2024-11-17 17:44:33 +0530` — simplify config handling
 - `2024-11-17 18:09:41 +0530` — update bootcamp model notes
+- `2024-11-22 17:57:36 +0530` — refactor helper logic
