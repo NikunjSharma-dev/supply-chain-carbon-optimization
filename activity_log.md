@@ -43,3 +43,4 @@
 - `2024-11-17 18:09:41 +0530` — update bootcamp model notes
 - `2024-11-22 17:57:36 +0530` — refactor helper logic
 - `2024-11-22 18:08:58 +0530` — minor cleanup
+- `2024-11-22 18:44:55 +0530` — fix edge case
