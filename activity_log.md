@@ -44,3 +44,4 @@
 - `2024-11-22 17:57:36 +0530` — refactor helper logic
 - `2024-11-22 18:08:58 +0530` — minor cleanup
 - `2024-11-22 18:44:55 +0530` — fix edge case
+- `2024-11-25 21:23:54 +0530` — simplify config handling
