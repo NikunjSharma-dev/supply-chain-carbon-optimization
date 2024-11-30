@@ -47,3 +47,4 @@
 - `2024-11-25 21:23:54 +0530` — simplify config handling
 - `2024-11-30 12:17:59 +0530` — polish documentation notes
 - `2024-11-30 13:12:43 +0530` — reorganize module structure
+- `2024-11-30 15:12:58 +0530` — add benchmark notes
