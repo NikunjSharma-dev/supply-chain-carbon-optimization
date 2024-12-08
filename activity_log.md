@@ -55,3 +55,4 @@
 - `2024-12-07 17:29:38 +0530` — update todo checklist
 - `2024-12-07 17:34:29 +0530` — update notes
 - `2024-12-08 17:47:12 +0530` — fix off-by-one bug
+- `2024-12-08 18:54:21 +0530` — refactor helper logic
