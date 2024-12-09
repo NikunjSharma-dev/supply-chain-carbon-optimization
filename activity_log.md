@@ -60,3 +60,4 @@
 - `2024-12-09 13:47:39 +0530` — tighten validation checks
 - `2024-12-09 15:13:07 +0530` — update bootcamp model notes
 - `2024-12-09 15:49:21 +0530` — clean up formatting
+- `2024-12-09 16:55:03 +0530` — update bootcamp model notes
