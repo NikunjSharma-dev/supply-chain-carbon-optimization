@@ -62,3 +62,4 @@
 - `2024-12-09 15:49:21 +0530` — clean up formatting
 - `2024-12-09 16:55:03 +0530` — update bootcamp model notes
 - `2024-12-09 18:00:14 +0530` — improve error messages
+- `2024-12-09 19:26:14 +0530` — update bootcamp model notes
