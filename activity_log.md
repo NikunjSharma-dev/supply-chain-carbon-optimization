@@ -64,3 +64,4 @@
 - `2024-12-09 18:00:14 +0530` — improve error messages
 - `2024-12-09 19:26:14 +0530` — update bootcamp model notes
 - `2024-12-09 19:37:13 +0530` — polish documentation notes
+- `2024-12-09 20:59:47 +0530` — adjust logging output
