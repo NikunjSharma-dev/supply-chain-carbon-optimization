@@ -57,3 +57,4 @@
 - `2024-12-08 17:47:12 +0530` — fix off-by-one bug
 - `2024-12-08 18:54:21 +0530` — refactor helper logic
 - `2024-12-09 12:31:46 +0530` — fix off-by-one bug
+- `2024-12-09 13:47:39 +0530` — tighten validation checks
