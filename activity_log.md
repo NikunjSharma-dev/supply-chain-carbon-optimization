@@ -66,3 +66,4 @@
 - `2024-12-09 19:37:13 +0530` — polish documentation notes
 - `2024-12-09 20:59:47 +0530` — adjust logging output
 - `2024-12-09 22:16:54 +0530` — reorganize module structure
+- `2024-12-11 19:19:07 +0530` — adjust scope 1-3 emission factors
