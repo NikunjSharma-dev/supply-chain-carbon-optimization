@@ -68,3 +68,4 @@
 - `2024-12-09 22:16:54 +0530` — reorganize module structure
 - `2024-12-11 19:19:07 +0530` — adjust scope 1-3 emission factors
 - `2024-12-11 20:23:42 +0530` — refactor helper logic
+- `2024-12-16 11:25:55 +0530` — improve error messages
