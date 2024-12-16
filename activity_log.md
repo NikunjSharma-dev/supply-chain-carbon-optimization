@@ -72,3 +72,4 @@
 - `2024-12-16 11:58:49 +0530` — update bootcamp model notes
 - `2024-12-16 12:38:49 +0530` — misc updates
 - `2024-12-16 13:09:36 +0530` — clean up formatting
+- `2024-12-16 14:10:26 +0530` — update todo checklist
