@@ -73,3 +73,4 @@
 - `2024-12-16 12:38:49 +0530` — misc updates
 - `2024-12-16 13:09:36 +0530` — clean up formatting
 - `2024-12-16 14:10:26 +0530` — update todo checklist
+- `2024-12-23 12:25:56 +0530` — tighten validation checks
