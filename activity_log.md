@@ -78,3 +78,4 @@
 - `2024-12-23 14:03:21 +0530` — update bootcamp model notes
 - `2024-12-23 14:34:17 +0530` — misc updates
 - `2024-12-23 16:01:45 +0530` — refine modal shift route clusters
+- `2024-12-24 17:58:23 +0530` — adjust scope 1-3 emission factors
