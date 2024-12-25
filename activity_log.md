@@ -80,3 +80,4 @@
 - `2024-12-23 16:01:45 +0530` — refine modal shift route clusters
 - `2024-12-24 17:58:23 +0530` — adjust scope 1-3 emission factors
 - `2024-12-24 19:03:01 +0530` — clean up formatting
+- `2024-12-25 13:45:02 +0530` — update todo checklist
