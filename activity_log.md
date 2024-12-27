@@ -81,3 +81,4 @@
 - `2024-12-24 17:58:23 +0530` — adjust scope 1-3 emission factors
 - `2024-12-24 19:03:01 +0530` — clean up formatting
 - `2024-12-25 13:45:02 +0530` — update todo checklist
+- `2024-12-27 11:15:33 +0530` — tighten validation checks
