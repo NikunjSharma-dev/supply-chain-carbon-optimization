@@ -93,3 +93,4 @@
 - `2024-12-30 14:34:04 +0530` — adjust scope 1-3 emission factors
 - `2024-12-30 15:56:01 +0530` — update todo checklist
 - `2024-12-30 16:07:38 +0530` — fix off-by-one bug
+- `2024-12-30 17:05:08 +0530` — improve error messages
