@@ -89,3 +89,4 @@
 - `2024-12-29 17:57:42 +0530` — clean up formatting
 - `2024-12-30 12:17:04 +0530` — fix edge case
 - `2024-12-30 12:58:07 +0530` — update todo checklist
+- `2024-12-30 13:44:36 +0530` — fix off-by-one bug
