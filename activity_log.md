@@ -100,3 +100,4 @@
 - `2025-01-07 19:02:02 +0530` — fix edge case
 - `2025-01-07 20:03:29 +0530` — misc updates
 - `2025-01-07 20:24:47 +0530` — simplify config handling
+- `2025-01-07 21:12:30 +0530` — adjust scope 1-3 emission factors
