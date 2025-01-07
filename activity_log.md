@@ -98,3 +98,4 @@
 - `2025-01-07 17:19:02 +0530` — adjust logging output
 - `2025-01-07 17:41:56 +0530` — tighten validation checks
 - `2025-01-07 19:02:02 +0530` — fix edge case
+- `2025-01-07 20:03:29 +0530` — misc updates
