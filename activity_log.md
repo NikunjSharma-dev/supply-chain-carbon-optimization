@@ -96,3 +96,4 @@
 - `2024-12-30 17:05:08 +0530` — improve error messages
 - `2025-01-07 16:26:20 +0530` — refine modal shift route clusters
 - `2025-01-07 17:19:02 +0530` — adjust logging output
+- `2025-01-07 17:41:56 +0530` — tighten validation checks
