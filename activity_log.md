@@ -104,3 +104,4 @@
 - `2025-01-09 14:44:54 +0530` — adjust logging output
 - `2025-01-11 16:06:05 +0530` — clean up formatting
 - `2025-01-11 16:12:44 +0530` — improve error messages
+- `2025-01-13 11:26:59 +0530` — adjust scope 1-3 emission factors
