@@ -109,3 +109,4 @@
 - `2025-01-13 14:13:34 +0530` — refine modal shift route clusters
 - `2025-01-13 14:22:16 +0530` — adjust scope 1-3 emission factors
 - `2025-01-13 14:54:55 +0530` — update todo checklist
+- `2025-01-13 16:04:07 +0530` — improve error messages
