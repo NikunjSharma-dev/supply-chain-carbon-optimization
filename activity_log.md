@@ -107,3 +107,4 @@
 - `2025-01-13 11:26:59 +0530` — adjust scope 1-3 emission factors
 - `2025-01-13 12:36:50 +0530` — adjust logging output
 - `2025-01-13 14:13:34 +0530` — refine modal shift route clusters
+- `2025-01-13 14:22:16 +0530` — adjust scope 1-3 emission factors
