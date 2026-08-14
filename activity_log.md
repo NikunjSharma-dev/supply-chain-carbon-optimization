@@ -115,3 +115,4 @@
 - `2026-08-14 12:43:45 +0530` — reorganize module structure
 - `2026-08-14 14:13:04 +0530` — update bootcamp model notes
 - `2026-08-14 15:33:13 +0530` — update todo checklist
+- `2026-08-14 16:36:47 +0530` — refactor helper logic
