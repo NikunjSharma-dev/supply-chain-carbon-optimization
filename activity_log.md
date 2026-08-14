@@ -113,3 +113,4 @@
 - `2025-01-13 17:01:13 +0530` — clean up formatting
 - `2026-08-14 11:15:00 +0530` — update todo checklist
 - `2026-08-14 12:43:45 +0530` — reorganize module structure
+- `2026-08-14 14:13:04 +0530` — update bootcamp model notes
