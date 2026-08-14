@@ -112,3 +112,4 @@
 - `2025-01-13 16:04:07 +0530` — improve error messages
 - `2025-01-13 17:01:13 +0530` — clean up formatting
 - `2026-08-14 11:15:00 +0530` — update todo checklist
+- `2026-08-14 12:43:45 +0530` — reorganize module structure
