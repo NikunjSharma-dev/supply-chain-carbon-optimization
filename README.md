@@ -1,30 +1,31 @@
 # Supply Chain Carbon Emission Optimization 🌿🚛
 
-> **Quantitative Logistics Modeling, Modal Shift Optimization, and Scope 1-3 Carbon Footprint Reduction.**
+> **Inter IIT Bootcamp Case Study — Quantitative Logistics Modeling, Modal Shift Strategy, and Scope 1–3 Carbon Footprint Reduction.**
 
-[![ESG](https://img.shields.io/badge/Domain-ESG%20%26%20Supply%20Chain-green.svg)](#overview--strategic-impact)
+[![Inter IIT](https://img.shields.io/badge/Event-Inter%20IIT%20Bootcamp-orange.svg)](#overview--strategic-impact)
+[![ESG](https://img.shields.io/badge/Domain-ESG%20%26%20Decarbonization-green.svg)](#overview--strategic-impact)
 [![Optimization](https://img.shields.io/badge/Methodology-Mathematical%20Optimization-blue.svg)](#optimization-framework)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ---
 
-## 🎯 Overview & Strategic Impact
+## 🎯 Overview & Strategic Context
 
-This repository contains the strategic analysis and quantitative optimization model developed during the **InternIIT Bootcamp** to address enterprise supply chain carbon intensity across manufacturing, warehousing, and multi-modal transport logistics.
+Formulated during the **Inter IIT Bootcamp**, this project delivers a quantitative optimization framework to tackle industrial supply chain carbon intensity across manufacturing hubs, regional distribution centers, and freight logistics routes.
 
-### Key Strategic Results:
-- **~28% Carbon Footprint Reduction:** Formulated route optimization and modal shift strategies (road-to-rail conversion).
-- **Warehouse Route Clustering:** Designed hub-and-spoke distribution networks minimizing empty-haul vehicle kilometers.
-- **Scope 1, 2 & 3 Accounting:** Established baseline GHG tracking across upstream suppliers and downstream last-mile operations.
+### Key Strategic Accomplishments:
+- 📉 **~28% Scope 1-3 GHG Reduction:** Designed load-factor optimization and modal shift algorithms converting long-haul road transport to electrified rail freight.
+- 📦 **Hub-and-Spoke Warehouse Clustering:** Optimized distribution route geography to drastically lower empty-haul Vehicle Miles Traveled (VMT).
+- 🧮 **Scope 1, 2 & 3 Accounting Baseline:** Built a granular carbon accounting model measuring emissions per ton-kilometer across supplier tiers and last-mile delivery vectors.
 
 ---
 
-## 📊 Optimization Framework
+## 📊 Decarbonization Framework
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
 │                        SUPPLY CHAIN EMISSION BASELINE                  │
-│  · Scope 1 (Fleet) · Scope 2 (Warehouses) · Scope 3 (Freight Partners) │
+│  · Scope 1 (Direct Fleet) · Scope 2 (Grid Power) · Scope 3 (Freight) │
 └──────────────────────────────────┬─────────────────────────────────────┘
                                    │
                                    ▼
@@ -44,8 +45,16 @@ This repository contains the strategic analysis and quantitative optimization mo
 
 ## 📁 Repository Artifacts
 
-- 📑 **`Optimising Carbon Emission in Supply Chains.pdf`**: Full master presentation deck detailing mathematical modeling, baseline emissions, and strategic recommendations.
-- 📦 **`Optimising Carbon Emission in Supply Chains_compressed.pdf`**: Compressed executive summary version optimized for quick review and sharing.
+- 📑 **`Optimising Carbon Emission in Supply Chains.pdf`**: Master 20-page presentation deck detailing mathematical modeling, baseline GHG accounting, and implementation roadmaps.
+- 📦 **`Optimising Carbon Emission in Supply Chains_compressed.pdf`**: Lightweight executive version optimized for mobile review.
+
+---
+
+## ⚙️ Key Methodologies & Toolkit
+
+- **Logistics Modeling:** Multi-objective route optimization & load consolidation.
+- **Carbon Metrics:** ISO 14064 GHG protocol alignment for Scope 1, 2, and 3 accounting.
+- **Strategic Impact:** Trade-off analysis balancing transport lead time vs. carbon intensity reduction.
 
 ---
 
